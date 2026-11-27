@@ -99,7 +99,7 @@ Real-time Price Prediction
 ```
 
 ---
-
+     
 ## 🏗️ System Architecture  
 
 ```
