@@ -87,7 +87,7 @@ Feature Engineering (7+ attributes)
         ↓
 Train-Test Split
         ↓
-Model Training (5 algorithms)
+Model Training (5 algorithms)    
         ↓
 Hyperparameter Tuning
         ↓
